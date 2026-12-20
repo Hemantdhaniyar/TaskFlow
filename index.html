@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TaskFlow</title>
+<meta name="description" content="TaskFlow is a calm task-management web app with dashboard, task list, Kanban board, calendar, team and settings.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<aside>
+ <div class="logo"><i>✓</i><span>TaskFlow</span></div>
+ <div class="ws" style="cursor:pointer" onclick="location.hash='team'"><b>S</b><div>Studio workspace<small>Pro plan</small></div></div>
+ <div class="lbl">WORKSPACE</div>
+ <nav id="nav"></nav>
+</aside>
+<main>
+ <header>
+  <input id="q" placeholder="Search anything…" aria-label="Search">
+  <div class="sp"><button class="ib" id="th" title="Toggle theme">◐</button><div class="av" id="me" style="background:#C98B7A;cursor:pointer" onclick="location.hash='settings'" title="Signed in"></div><button class="ib" id="lo">Log out</button></div>
+ </header>
+ <div id="view"></div>
+</main>
+<div id="auth">
+ <section class="al">
+  <div class="logo"><i>✓</i><span>TaskFlow</span></div>
+  <div class="hero"><small>LESS BUSY. MORE IMPACT.</small><h2>From to-do<br>to done.</h2><p>A calmer place to plan, collaborate, and move your best work forward.</p></div>
+  <div class="dayc"><div class="hd"><i>✓</i>Your day, in flow</div><small>Small steps. Meaningful progress.</small>
+   <div class="ci on"><i>✓</i>Map out the big idea</div><div class="ci"><i>✓</i>Bring the team together</div><div class="ci"><i>✓</i>Make something great</div></div>
+  <div class="quote"><div class="av">AM</div><div>“Finally, our work has room to breathe.”<small>Alex Morgan · Product Designer</small></div></div>
+  <div class="cp">© 2026 TaskFlow</div>
+ </section>
+ <section class="ar">
+  <div class="af">
+   <div class="logo mlogo"><i>✓</i><span>TaskFlow</span></div>
+   <h1 id="at">Welcome back.</h1><p class="sub" id="as">Good to see you. Let’s get back into flow.</p>
+   <button type="button" class="gb" id="gg"><b>G</b>Continue with Google</button>
+   <div class="or">or</div>
+   <form id="af" class="f" novalidate>
+    <label id="nl" style="display:none">Full name<input id="an" placeholder="Your full name" autocomplete="name"></label>
+    <label>Email address<input id="ae" type="email" placeholder="you@company.com" autocomplete="email"></label>
+    <label>Password<div class="pw"><input id="ap" type="password" placeholder="Enter your password" autocomplete="current-password"><button type="button" id="eye" aria-label="Show password"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div></label>
+    <div class="hint" id="hint" style="display:none">Use 8+ characters with letters and numbers.</div>
+    <div class="row" id="rem"><label class="ck"><input type="checkbox" id="rm" checked>Remember me</label><a id="fp">Forgot password?</a></div>
+    <label class="ck" id="terms" style="display:none"><input type="checkbox" id="tc">I agree to the Terms of Service and Privacy Policy</label>
+    <div class="err" id="er" role="alert"></div>
+    <button class="btn" id="ab" type="submit">Sign in</button>
+   </form>
+   <div class="sw2" id="sw"></div>
+  </div>
+  <div class="afoot">Your work, securely in sync.</div>
+ </section>
+</div>
+<div class="mdl" id="md" hidden></div>
+<div class="toast" id="toast"></div>
+<script src="js/state.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/team.js"></script>
+<script src="js/data.js"></script>
+<script src="js/views.js"></script>
+<script src="js/router.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

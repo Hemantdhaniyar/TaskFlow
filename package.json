@@ -1,0 +1,9 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "TaskFlow - a calm task-management web app (HTML, CSS, Vanilla JS, localStorage)",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
